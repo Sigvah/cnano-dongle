@@ -62,10 +62,10 @@ manifest:
     # soft-off-plus revision.
     - name: wafer-zmk-config
       remote: oleksandrmaslov
-      revision: 4c110e7fec80e461b65f26f66961e5f6266118cb
+      revision: e9ee673873fb52a0461e7c8117b8676f58e7abff
     - name: zmk-soft-off-plus
       remote: oleksandrmaslov
-      revision: ef9eacf6f08e77101df4c2f186b45c10cc467365
+      revision: 42784a454ca21ccd46c99497cca6af7d0df4bf13
     # Optional host-info screens for the Wafer (time, volume, media). Only used
     # by the *_hid_display builds; needs the qmk-hid-host app on the computer.
     - name: zmk-split-hid-display
