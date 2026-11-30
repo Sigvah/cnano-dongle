@@ -4,6 +4,15 @@ include:
   - board: wafer_left
   - board: wafer_right
 
+  # Same keymap, with the host-info screens (time, volume, now playing).
+  # Flash these instead of the two above to try them.
+  - board: wafer_left
+    snippet: wafer-hid-display
+    artifact-name: wafer_left_hid_display
+  - board: wafer_right
+    snippet: wafer-hid-display
+    artifact-name: wafer_right_hid_display
+
   # Flash these once to clear stored bonds on a half, then flash the normal firmware.
   - board: wafer_left
     cmake-args: -DCONFIG_ZMK_SETTINGS_RESET_ON_START=y
