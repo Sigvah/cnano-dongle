@@ -18,16 +18,9 @@
         combo_HYP { key-positions = <33 34>; };             // enter + backspace
         combo_layer_toggle { key-positions = <31 34>; };    // space + backspace
 
-        // Sticky Shift tuning for the Wafer. Both only fire when no other key was
-        // pressed in the 100 ms before, so rolls in the middle of a word type letters.
-        combo_sticky_shift_left {            // R + S: wider window, it was hard to hit
-            timeout-ms = <40>;
-            require-prior-idle-ms = <100>;
-        };
-        combo_sticky_shift_right {           // E + I: tighter window, e->i rolls fired it
-            timeout-ms = <18>;
-            require-prior-idle-ms = <100>;
-        };
+        // Sticky Shift tuning for the Wafer.
+        combo_sticky_shift_left { timeout-ms = <40>; };     // R + S: wider window, it was hard to hit
+        combo_sticky_shift_right { timeout-ms = <18>; };    // E + I: tighter window, e->i rolls fired it
     };
 };
 
