@@ -22,7 +22,7 @@
         combo_ae {                         // æ
             timeout-ms = <40>;
             bindings = <&kp APOS>;
-            key-positions = <7 8>;
+            key-positions = <1 2>;
         };
 
         combo_v {                          // v
@@ -115,7 +115,7 @@
         combo_question_exclaim {           // ?!
             timeout-ms = <40>;
             bindings = <&ques_excl>;
-            key-positions = <1 2>;
+            key-positions = <7 8>;
         };
 
         combo_at_mac {                     // @
