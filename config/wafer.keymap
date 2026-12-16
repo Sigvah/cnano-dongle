@@ -26,7 +26,7 @@
 
 // Mac sleep: Option+Cmd+Power is macOS's "sleep now" shortcut. The modifiers go
 // down first and the power key is held briefly, because macOS ignores very short
-// presses of a bare power key.
+// presses of the power key (about half a second is needed).
 / {
     macros {
         mac_sleep: mac_sleep {
@@ -36,7 +36,7 @@
             tap-ms = <15>;
             bindings
                 = <&macro_press &kp LALT &kp LGUI>
-                , <&macro_wait_time 250>
+                , <&macro_wait_time 600>
                 , <&macro_press &kp C_POWER>
                 , <&macro_wait_time 15>
                 , <&macro_release &kp C_POWER &kp LGUI &kp LALT>
