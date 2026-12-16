@@ -24,6 +24,27 @@
     };
 };
 
+// Mac sleep: Option+Cmd+Power is macOS's "sleep now" shortcut. The modifiers go
+// down first and the power key is held briefly, because macOS ignores very short
+// presses of a bare power key.
+/ {
+    macros {
+        mac_sleep: mac_sleep {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <15>;
+            tap-ms = <15>;
+            bindings
+                = <&macro_press &kp LALT &kp LGUI>
+                , <&macro_wait_time 250>
+                , <&macro_press &kp C_POWER>
+                , <&macro_wait_time 15>
+                , <&macro_release &kp C_POWER &kp LGUI &kp LALT>
+                ;
+        };
+    };
+};
+
 / {
     keymap {
         compatible = "zmk,keymap";
@@ -41,7 +62,7 @@
         // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
              &lt 7 Z       &hml MEH X    &hml HYP C    &kp D         &kp V             &kp K         &kp H      &hmr HYP COMMA   &hmr MEH DOT &lt 7 NB_MINUS
         // ╰─────────────┴─────────────┴───────┬─────┴───────┬─────┴───────┬─────┴───────╮   ╭───────┴─────┬───────┴─────┬───────┴─────┬───────┴─────────────┴─────────────╯
-                                         &kp ESC       &lt_spcesc 2 0 &blt 5 TAB       &lt 6 ENTER   &lt_bspc 4 0  &kp C_POWER
+                                         &kp ESC       &lt_spcesc 2 0 &blt 5 TAB       &lt 6 ENTER   &lt_bspc 4 0  &mac_sleep
         //                                   ╰─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────┴─────────────╯
             >;
 
