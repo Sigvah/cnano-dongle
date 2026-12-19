@@ -3,18 +3,11 @@
 / {
     esb_link {
         compatible = "zmk,split-esb";
-        /* Varied bytes: an all-same-byte address syncs poorly (damex README). */
-        base-address = [C4 6B 2E 91];
-        /*
-         * Trackball motion goes out without ACK, as running totals that heal
-         * from the next packet or keepalive. Keys, buttons and battery stay
-         * ACK'd. Pairs are <INPUT_EV_REL INPUT_REL_X>, <INPUT_EV_REL INPUT_REL_Y>.
-         */
-        lossy-codes = <0x02 0x00>, <0x02 0x01>;
+        base-address = [E7 E7 E7 E7];
         peripherals {
             right: peripheral_right {
                 pipe = <0>;
-                prefix = <0x4B>;
+                prefix = <0xE7>;
                 weight = <1>;
             };
             left: peripheral_left {
