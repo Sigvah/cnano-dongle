@@ -1,0 +1,2 @@
+config SHIELD_LEONARDO_KEYCAPRIO
+    def_bool $(shields_list_contains,leonardo_keycaprio)

@@ -1,0 +1,9 @@
+file_format: "1"
+id: leonardo_keycaprio
+name: Leonardo KeycapRio
+type: shield
+url: https://github.com/StephanMoeller/Leonardo-KeycapRio
+requires: [pro_micro]
+features:
+  - keys
+  - studio
